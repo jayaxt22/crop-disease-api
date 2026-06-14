@@ -1,0 +1,25 @@
+services:
+  - type: web
+    name: crop-disease-api
+    runtime: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: python app.py
+    envVars:
+      - key: GROQ_API_KEY
+        sync: false          # you fill this in Render dashboard
+      - key: DB_HOST
+        sync: false
+      - key: DB_PORT
+        sync: false
+      - key: DB_USER
+        sync: false
+      - key: DB_PASS
+        sync: false
+      - key: DB_NAME
+        value: crop_disease_db
+      - key: FLASK_DEBUG
+        value: "false"
+      - key: TOKEN_TTL_HOURS
+        value: "72"
+      - key: ADMIN_SECRET
+        sync: false

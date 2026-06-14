@@ -1,0 +1,10 @@
+flask>=3.0.0
+flask-cors>=4.0.0
+python-dotenv>=1.0.0
+anthropic>=0.25.0
+werkzeug>=3.0.0
+pymysql>=1.1.0
+cryptography>=42.0.0
+tensorflow>=2.13.0
+Pillow>=10.0.0
+numpy>=1.24.0

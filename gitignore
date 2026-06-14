@@ -1,0 +1,29 @@
+# Secrets — NEVER commit these
+.env
+*.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+venv/
+venv310/
+.venv/
+*.egg-info/
+
+# Uploaded images (can be large)
+uploads/
+
+# Model file (large binary — host separately or use Git LFS)
+keras_model.h5
+
+# Dataset images
+plantvillage/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
